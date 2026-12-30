@@ -2,7 +2,7 @@
 
 ## 紹介動画
 
-https://github.com/user-attachments/assets/11faa3ed-3bfe-4727-869e-c9111d419dc5
+https://github.com/user-attachments/assets/9080ce66-93a0-428f-927b-09a61088c7a4
 
 A map-based web app for finding toilets around Nagoya University, with amenity filters, reviews, favorites, and rule-based congestion estimates. Developed by a university club team; my role focused on ideation, technology selection, UX direction, and code review. Junior members implemented most of the application code.
 名古屋大学のキャンパスで、近くのトイレを地図から探せるWebアプリです。設備、口コミ、距離などを見比べて行き先を選べるほか、時間帯・立地・設備・天気を使った混雑度の推定も確認できます。
